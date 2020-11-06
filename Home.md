@@ -1,4 +1,4 @@
-# Idée de projet
+# Idée du projet
 ## Public cible
 Producteurs de films et gérant de cinéma
 
